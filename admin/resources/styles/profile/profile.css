@@ -1,0 +1,195 @@
+.adminfrofile-cont {
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+}
+
+.adminprofile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: .8rem;
+    border-bottom: 1px solid #ccc;
+    max-width: 95%; 
+    margin: 0 auto; 
+}
+
+/* Container name */
+.adminprof-titlehead {
+    flex: 1;
+}
+
+.adminprof-titlehead p {
+    font-size: 2rem;
+    color: #6DA06C;
+    margin-top: -10px;
+    margin-left: 2rem; 
+}
+
+/* Right-side container (Search bar + Notification bell) */
+.adminprof-header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Search Bar */
+.adminprof-searchbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.adminprof-searchbar input {
+    padding: 0.5rem 2.5rem 0.5rem 0.8rem; 
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 400px;
+}
+
+/* Search Icon Inside Input */
+.adminprof-searchbar i {
+    position: absolute;
+    right: 10px;
+    font-size: 1.2rem;
+    color: black;
+    cursor: pointer;
+}
+
+/* Notification Bell */
+.adminprof-notif-bell i {
+    font-size: 1.5rem;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+}
+
+.adminprof-notif-bell i:hover {
+    color: #6DA06C;
+}
+
+/* Profile Picture Container */
+.adminprof-profilepic-left {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* Profile Image */
+.adminprof-profilepic-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* "Add Profile" Overlay */
+.add-profile-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+/* Personal Info Container */
+.adminprof-personalinfo-cont {
+    width: 95%;
+    max-width: 780px;
+    margin: 3rem auto 0 auto; 
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.personalinfo-cont-header {
+    background-color: #6DA06C;
+    color: white;
+    padding: .5rem;
+    font-weight: normal;
+}
+
+.adminprof-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 1.5rem;
+}
+
+.adminprof-profilepic-left img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.adminprof-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    flex: 1;
+    min-width: 300px;
+}
+
+.adminprof-info-item {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    min-width: 250px;
+}
+
+.adminprof-info-item label {
+    font-weight: normal;
+    color: #747474;
+    margin-bottom: 5px;
+}
+
+.adminprof-info-item input {
+    border: none;
+    background-color: transparent;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100%;
+    font-size: medium;
+}
+
+.adminprof-editbtn {
+    text-align: right;
+    padding: 1rem;
+}
+
+.adminprof-editbtn button {
+    width: 120px;
+    border-radius: 20px;
+    background-color: #4CA745;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.adminprof-editbtn .admin-update {
+    width: 120px;
+    border-radius: 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}

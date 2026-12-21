@@ -1,0 +1,693 @@
+div.content-cont {
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+.content {
+    padding-top: 5px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.search-form-container .form-container {
+    background: #f9f9f9;
+    gap: 10px;
+    height: 100%;
+    min-height: 300px;
+    padding: 20px;  
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+.addlink-table-container .table-container {
+    padding: 20px;
+    background: #f9f9f9;
+    min-height: 310px;
+    width: 100%;
+    background: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px; /* Rounded corners */
+    overflow: hidden; /* Ensures the border-radius applies properly */
+    border: 1px solid #ddd; /* Keeps the border around the table */
+}   
+.tablers-containers {
+    margin-top: 10px;
+    padding: 20px;
+    background: #f9f9f9;
+    min-height: 250px;
+    width: 90%;
+    background: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}   
+.bookinfo-container {
+    background: white;
+    padding: 15px;  /* Reduced padding */
+    height: min-content;
+    border-radius: 1dvh;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}   
+
+.bookinfos-container {
+    background: #f9f9f9;
+    margin-top: 20px;
+    padding: 15px;  /* Reduced padding */
+    height: 100%;
+    min-height: 200px; /* Reduced minimum height */
+    width: 350px; /* Reduced width */
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    display: none;
+}   
+.bookinfos-container h2 {
+    text-align: center;
+    color: #5a8f5a;
+    font-size: 17px;  /* Slightly smaller font size for the heading */
+}
+
+.bookinfos-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.bookinfos-container .input-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;    
+    gap: 8px;  /* Reduced gap between label and input */
+    margin-bottom: 10px;  /* Reduced margin */
+    border-radius: 30px;  /* Adjusted border-radius for the whole input box */
+}
+
+.bookinfos-container .select-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;    
+    gap: 8px;  /* Reduced gap between label and input */
+    margin-bottom: 10px;
+    margin-top: 10px;  /* Reduced margin */
+    border-radius: 30px;  /* Adjusted border-radius for the whole input box */
+}
+
+
+.bookinfos-container.input-box label {
+    margin-right: 8px;  /* Reduced margin */
+    color: #666;
+    font-size: 14px;  /* Slightly smaller font size */
+    width: 120px;  /* Fixed width for the label */
+}
+
+.bookinfos-container.input-box input[type="text"],
+.bookinfos-container.input-box input[type="password"] {
+    padding: 8px 16px; 
+    border-radius: 20px;  
+    border: 1px solid #ccc;  
+    font-size: 14px;  
+    width: 100%; 
+}
+
+.bookinfos-container.input-box button {
+    padding: 8px 16px;  /* Reduced padding */
+    color: white;
+    border: none;
+    border-radius: 50px;  /* Applied border-radius for the button */
+    cursor: pointer;
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfos-container label {
+    margin-bottom: 5px;
+    color: #666;
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfos-container input[type="text"],
+.bookinfos-container input[type="password"] {
+    width: calc(100% - 18px);  /* Adjusted width */
+    padding: 8px;  /* Reduced padding */
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfos-container .savebtn{
+    width:fit-content;
+    padding: 8px 16px;  /* Reduced padding */
+    background-color: #3795E4;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;  /* Slightly smaller font size */
+    margin-left: auto; /* This will push the button to the right */
+    display: block;    /* Make the button a block element */
+}
+
+
+.bookinfos-container .generatebtn {
+    background-color: #1F1F1F;
+    color: white;
+    border-radius: 50px;
+    /* Additional styles */
+}
+
+.bookinfos-container .verifybtn {
+    background-color: #F28482;
+    color: white;
+    border-radius: 50px;
+    /* Additional styles */
+}
+
+.bookinfos-container .generatebtn:hover {
+    background-color:rgb(51, 51, 51);
+}
+.bookinfos-container .verifybtn:hover {
+    background-color:rgb(190, 0, 0);
+}
+
+.bookinfos-container .savebtn:hover {
+    background-color:rgb(0, 80, 185);
+}
+.bookinfos-container .disable:hover {
+    background-color:rgb(255, 34, 34);
+}
+
+.bookinfos-container .button-container {
+    display: flex;              /* Enable Flexbox layout */
+    justify-content: space-between; /* Push buttons to the far left and right */
+    align-items: center;        /* Vertically center the buttons (optional) */
+}
+
+.bookinfos-container .disable {
+    padding: 8px 16px;
+    background-color: rgb(190, 0, 0); /* Gray color for disable button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: not-allowed;
+    font-size: 14px;
+    /* Additional styling for disabled button if necessary */
+}
+
+.bookinfos-container .savebtn {
+    width: fit-content;
+    padding: 8px 16px;
+    background-color: #3795E4;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.select-box {
+    margin-bottom: 10px;
+}
+
+.select-box select {
+    padding: 8px 16px; 
+    border-radius: 20px;  
+    border: 1px solid #ccc;  
+    font-size: 14px;  
+    width: 100%; 
+}
+
+.select-box select:focus {
+    border-color: #555; /* Darker gray on focus */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/*Ending Line */
+
+.bookinfo-container h2 {
+    text-align: center;
+    color: #5a8f5a;
+    font-size: 17px;  /* Slightly smaller font size for the heading */
+}
+
+.bookinfo-container form {
+    display: grid;
+    gap: 1dvh;
+}
+
+.bookinfo-container .input-box {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: auto 1fr;
+    gap: 8px;  /* Reduced gap between label and input */
+}
+
+.input-box label {
+    margin-right: 8px;  /* Reduced margin */
+    color: #666;
+    font-size: 14px;  /* Slightly smaller font size */
+    
+}
+
+.input-box input[type="text"],
+.input-box input[type="password"] {
+    padding: 8px 16px;  /* Reduced padding */
+    border-radius: 20px;  /* Added border-radius for the input field */
+    border: 1px solid #ccc;  /* Set border to make sure it's visible */
+    font-size: 14px;  /* Slightly smaller font size */
+    width: 100%;  /* Ensures the input box takes up available space */
+}
+
+.input-box button {
+    padding: 8px 16px;  /* Reduced padding */
+    color: white;
+    border: none;
+    border-radius: 50px;  /* Applied border-radius for the button */
+    cursor: pointer;
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfo-container label {
+    margin-bottom: 5px;
+    color: #666;
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfo-container input[type="text"],
+.bookinfo-container input[type="password"] {
+    width: calc(100% - 18px);  /* Adjusted width */
+    padding: 8px;  /* Reduced padding */
+    font-size: 14px;  /* Slightly smaller font size */
+}
+
+.bookinfo-container .savebtn{
+    width:fit-content;
+    padding: 8px 16px;  /* Reduced padding */
+    background-color: #3795E4;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;  /* Slightly smaller font size */
+    margin-left: auto; /* This will push the button to the right */
+    display: block;    /* Make the button a block element */
+}
+
+
+
+
+.bookinfo-container .generatebtn {
+    background-color: #1F1F1F;
+    color: white;
+    border-radius: 50px;
+    /* Additional styles */
+}
+
+.bookinfo-container .verifybtn {
+    background-color: #F28482;
+    color: white;
+    border-radius: 50px;
+    /* Additional styles */
+}
+
+.bookinfo-container .generatebtn:hover {
+    background-color:rgb(51, 51, 51);
+}
+.bookinfo-container .verifybtn:hover {
+    background-color:rgb(190, 0, 0);
+}
+
+.bookinfo-container .savebtn:hover {
+    background-color:#0050b9;
+}
+.bookinfo-container .disable:hover {
+    background-color:#ff2222;
+}
+
+.bookinfo-container .bkeepnewbtn:hover {
+    background-color:#00ad26;
+}
+.bookinfo-container .bkeepcancelbtn:hover {
+    background-color:#ff2222;
+}
+
+.bookinfo-container .button-container {
+    display: grid;
+    padding: 1dvh 2dvh;
+    justify-content: center;
+    justify-items: center;
+}
+
+.bookinfo-container .disable {
+    padding: 8px 16px;
+    background-color: #be0000; /* Gray color for disable button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 2.4dvh;
+    width: min-content;
+}
+.bookinfo-container .bkeepnewbtn{
+    padding: 8px 16px;
+    background-color: #5a8f5a;/* Gray color for disable button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.bookinfo-container .bkeepsavebtn{
+    padding: 8px 16px;
+    background-color: #3795E4;/* Gray color for disable button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.bookinfo-container .bkeepcancelbtn{
+    width: fit-content;
+    padding: 8px 16px;
+    background-color: #be0000;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.bookinfo-container .savebtn {
+    width: fit-content;
+    padding: 8px 16px;
+    background-color: #3795E4;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.table-wrapper {
+    width: 100%;
+    max-height: 260px; /* Adjust height as needed */
+    overflow-x: auto; /* Enables horizontal scrollbar */
+    overflow-y: auto; /* Enables vertical scrollbar */
+    border-radius: 20px; /* Rounded corners */
+    border: 1px solid #ddd; /* Adds a border around the table */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+thead {
+    background: #6DA06C;
+    font-size: 13px;
+    color: white;
+    font-weight: bold;
+}
+
+
+th, td {
+    padding: 10px;
+    font-size: 12px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #d4e9d4;
+    transition: 0.3s;
+}
+
+
+.active-row {
+    background-color: #d4e9d4 !important;
+}
+
+.business-table-wrapper {
+    width: 100%;
+    max-height: 260px; /* Adjust height as needed */
+    overflow-x: auto; /* Enables horizontal scrollbar */
+    overflow-y: auto; /* Enables vertical scrollbar */
+    border-radius: 20px; /* Rounded corners */
+    border: 1px solid #ddd; /* Adds a border around the table */
+}
+
+
+.bkeeper-tables {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bkeeper-tables .thead {
+    background: #5a8f5a;
+    font-size: 13px;
+    color: white;
+    font-weight: bold;
+}
+
+
+.bkeeper-tables th, td {
+    padding: 10px;
+    font-size: 12px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.bkeeper-tables .tbody tr:hover {
+    background: #d4e9d4;
+    transition: 0.3s;
+}
+
+.busnbtn-delete {
+    background: url('/assets/trashbin.png') no-repeat center center;
+    background-size: 70%; /* Adjust to fit the button */
+    background-color: #f44336; /* Red background */
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: auto;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .search-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 5px;
+    padding: 10px;
+    width: 100%;
+}
+
+.search-bar {
+    padding: 8px 12px;
+    width: 30%;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.add-link {
+    padding: 8px 16px;
+    background-color: #3795E4;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.add-link:hover {
+    background-color: #1f6bb8;
+} */
+
+.search-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align search bar to the right */
+    gap: 10px;
+    width: 35%;
+}
+
+/* Search bar container */
+.search-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* Moves the search bar to the right */
+    padding: 10px;
+}
+
+/* Styled search bar */
+.search-bar-bkeeps {
+    padding: 4px 8px;
+    width: 250px; /* Adjust width as needed */
+    border: 1px solid #ccc;
+    border-radius: 20px; /* Rounded corners */
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Focus effect */
+.search-bar-bkeeps:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+
+.addlink-table-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align search bar to the right */
+    gap: 10px;
+    width: 35%;
+    
+}
+
+.addlink-table-container .add-link{
+    display: block;
+    text-align: right; /* Aligns the text to the right */
+    margin-right: 20px; /* Matches the margin of .form-container */
+    color: #1F1F1F; /* Customize the color */
+    font-weight: 100;
+    text-decoration: underline;
+}
+
+.addlink-table-container .add-link:hover{
+   color: #be0000;
+}
+
+
+
+/*DISABLED ACC MODAL */
+
+.disable-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.disable-modal {
+    height: 80vh; /* 80% of the viewport height */
+    background: white;
+    padding: 20px;
+    width: 50%;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.disable-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.disable-modal-content {
+    margin: 15px 0;
+}
+.disabled-table-container {
+    max-height: 300px; /* Set the fixed height for scrolling */
+    overflow-y: auto; /* Enable vertical scrolling */
+    border: 1px solid #ccc; /* Optional: adds a border for clarity */
+}
+
+
+.disable-modal-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.footerbtn {
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.accbtn-delete {
+    margin-top: 20px;
+    color: white;
+    width: fit-content;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: #CC3A40;
+    
+}
+
+.accbtn-enable {
+    margin-top: 20px;
+    color: white;
+    width: fit-content;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: #4BAE4F;
+
+}
+
+.search-filter-container {
+display: flex;
+justify-content: space-between;
+margin-bottom: 10px;
+}
+
+#disabled-search-input, #roleFilter {
+padding: 8px;
+border: 1px solid #ccc;
+border-radius: 30px;
+}
+
+#disabled-search-input {
+width: 40%;
+}
+
+#roleFilter {
+width: 20%;
+}
+
+
+span#bkeep-passfield{
+    position: relative;
+    display: flex;
+    align-items: center;
+    z-index: 0;
+    width: calc(100% - 90px);
+}
+
+span#bkeep-passfield img{
+    position: absolute;
+    right: 10px;
+    width: 1.5rem;
+    /* z-index: 999; */
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+input[name=bkeeper-password]{
+    width: 100% !important;
+    padding-right: 2.4rem !important;
+}

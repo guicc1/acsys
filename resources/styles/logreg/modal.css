@@ -1,0 +1,607 @@
+.modal-cont,
+.modal-cont-signup {
+    display: none;  
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+}
+
+/* When visible, add the .show class */
+.modal-cont.show,
+.modal-cont-signup.show {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Box Styling */
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20%;  
+    max-width: 90%;
+    background-color: rgb(255, 255, 255, .8);
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+div.head {
+    position: relative;
+    width: 100%;
+    background-color: #BDC7BC;
+    padding: 0.5rem 1rem;
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+div.icon {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+div.icon img {
+    position: relative;
+    height: auto;
+    width: 7rem;
+}
+
+div.modal-form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.4rem;
+}
+
+div.modal-form p#title {
+    font-weight: 500;
+}
+
+div.modal-form p#remind {
+    font-size: 0.85rem;
+    margin: 0.3rem 0;
+}
+
+div.modal-form p#remind span {
+    display: block;
+    color: #747474;
+}
+
+div.modal-form form input#vercode,
+div.modal-form form input#logvercode {
+    width: 15rem;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: 1px solid #969696;
+    text-align: center;
+}
+
+div.modal-form form a {
+    text-decoration: none;
+    color: #3795E4;
+    font-size: 0.85rem;
+}
+
+div.modal-form form button {
+    margin: 1rem 0;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    background-color: #6DA06C;
+    color: white;
+    font-weight: 600;
+}
+
+
+/* CLIENTS LOGIN*/
+
+
+ /* .client-modal-cont {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+    align-content: center;
+    justify-items: center;
+} 
+
+/* When visible, add the .show class  
+ .client-modal-cont.show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.clientmodal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20%;  
+    max-width: 90%;
+    background-color: rgb(255, 255, 255, .8);
+    border-radius: 10px;
+    text-align: center;
+} 
+*/
+
+.client-modal-cont {
+    display: none;
+    /* display: grid; */
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+    align-content: center;
+    justify-items: center;
+}
+
+.regmodal#ClientLoginVerification {
+    width: 25%;
+    min-width: 300px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    /* padding: 20px; */
+}
+
+div.head {
+    position: relative;
+    width: 100%;
+    background-color: #BDC7BC;
+    padding: 0.5rem 1rem;
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: 100;
+    margin-bottom: 1rem;
+}
+
+div.icon {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+}
+
+div.icon img {
+    position: relative;
+    height: auto;
+    width: 7rem;
+    /* background-color: #fff; */
+}
+
+div.modal-form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.4rem;
+}
+
+div.modal-form p#title {
+    font-weight: 500;
+}
+
+div.modal-form p#remind {
+    font-size: 0.85rem;
+    margin: 0.3rem 0;
+}
+
+div.modal-form p#remind span {
+    display: block;
+    color: #747474;
+}
+
+div.modal-form form input#vercode,
+div.modal-form form input#clientlogvercode {
+    width: 15rem;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: 1px solid #969696;
+    text-align: center;
+}
+
+div.modal-form form input#clientlogvercode::-webkit-inner-spin-button {
+    display: none;
+}
+
+div.modal-form form a {
+    text-decoration: none;
+    color: #3795E4;
+    font-size: 0.85rem;
+}
+
+div.modal-form form button {
+    margin: 1rem 0;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    background-color: #6DA06C;
+    color: white;
+    font-weight: 600;
+} 
+
+
+/*PROFILE REG MODAL*/
+
+.modal-cont-profile {
+    /* display: grid; */
+    display: none;
+    align-content: center;
+    justify-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; /* Full viewport width */
+    height: 100%; /* Full viewport height */
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+    padding: 2rem;
+}
+.regmodal#ProfReg {
+    /* width: 50%; */
+   
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    /* text-align: center; */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  
+}
+
+.modal-cont-profile form{
+    width: 60%;
+}
+
+
+.head {
+    width: 100%;
+    background-color: #BDC7BC;
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-radius: 5px 5px 0 0; 
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.profinfo-container{
+    background: white;
+    margin: 0 3rem;
+    border-radius: 18px;
+}
+
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* gap: 10px; */
+    /* padding: 10px 0; */
+}
+
+.client-id {
+    text-align: left;
+    padding: .5rem 1.4rem;
+    position: absolute;
+    margin: 4rem 2rem;
+}
+
+
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.icon img {
+    width: 80px;
+    height: auto;
+}
+
+.profinfo-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    text-align: left;
+}
+
+.left-section, .right-section {
+    padding: 10px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label:not(div label) {
+    font-weight: bold;
+    min-width: 180px;
+    text-align: right;
+}
+
+/* input {
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    min-width: 10rem;
+    width: 100%;
+} */
+
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.skipbtn, .nextbtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.skipbtn, .nextbtn {
+    background-color: #FE646F;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 20px; 
+    width: auto; 
+    min-width: 50px; 
+    max-width: 100px; 
+    flex-grow: 1; 
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+.nextbtn {
+    background-color: #6DA06C;
+}
+
+/*Profile upload style*/
+
+.profupload {
+    justify-items: center;
+    width: 100%;
+    align-content: center;
+    display: grid;
+}
+
+.profupload img {
+    
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    transition: 0.3s ease;
+    vertical-align: middle;
+}
+
+div.profupload > label{
+    cursor: pointer;
+    display: block;
+    width: min-content;
+    border-radius: 100px 100px 0px 0px;
+    padding: 1rem;
+    background-color: white;
+}
+
+.profupload img:hover {
+    border-color: #6DA06C;
+    opacity: 0.8;
+}
+
+
+
+
+/* BUSINESS REG MODAL */
+.modal-cont-business {
+    /* display: grid; */
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+    align-content: center;
+    justify-items: center;
+}
+
+.regmodal#business-prof {
+    width: 50%;
+    min-width: 600px;
+    background-color: rgb(255, 255, 255, 0.8);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 0;
+}
+
+
+
+/* BUSINESS INFO CONTAINER */
+.businesInfo-container {
+    background: white;
+    margin: 3vh;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #5B7D5A;
+}
+
+/* FORM GRID */
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* LEFT & RIGHT SECTIONS */
+.left-sect, .right-sect {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.business-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.business-input label {
+    font-weight: 100;
+    min-width: 150px;
+    text-align: right;
+    color: #747474;
+    font-size: 15px;
+}
+
+.clientprof-id {
+    text-align: left;
+    padding: .5rem 1.4rem;
+}
+
+
+.business-input input, .business-input select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    width: 100%;
+}
+
+/* BUTTONS */
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#skipbtn, #backbtn, #donebtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    width: auto;
+    min-width: 50px;
+    max-width: 120px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+#skipbtn{
+    background: #FE646F;
+    color: white;
+}
+
+#backbtn {
+    background-color: #5CB4FD;
+    color: white;
+}
+
+#donebtn {
+    background-color: #6DA06C;
+    color: white;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .info-grid {
+        flex-direction: column;
+    }
+    .left-sect, .right-sect {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+    .modal {
+        width: 50%; /* Slightly wider on smaller screens */
+        padding: 1.2rem;
+    }
+
+    div.modal-form form input#vercode,
+    div.modal-form form input#clientlogvercode {
+        width: 12rem; /* Reduce input width */
+    }
+}
+
+/* Small Screens (Phones) */
+@media (max-width: 768px) {
+    .modal {
+        width: 70%; /* Increase width for readability */
+        padding: 1rem;
+    }
+
+    /* div.head {
+        font-size: 1rem; Reduce header size
+        padding: 0.6rem 1rem;
+    } */
+
+    div.modal-form form input#vercode,
+    div.modal-form form input#logvercode {
+        width: 10rem; /* Make input fields smaller */
+        padding: 0.5rem;
+    }
+
+    div.modal-form form button {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra Small Screens (Very Small Phones) */
+@media (max-width: 480px) {
+    .modal {
+        width: 90%; /* Almost full width */
+        padding: 0.8rem;
+    }
+
+    div.modal-form form input#vercode,
+    div.modal-form form input#logvercode {
+        width: 9rem;
+    }
+
+    div.modal-form form button {
+        padding: 0.4rem;
+        font-size: 0.85rem;
+    }
+}

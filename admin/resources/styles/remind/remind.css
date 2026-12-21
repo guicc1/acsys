@@ -1,0 +1,41 @@
+div.remind{
+    position: fixed;
+    /* background-color: aliceblue; */
+    z-index: 99999;
+    width: 100%;
+    margin: .3rem auto;
+    display: none;
+    top: .25rem;
+}
+
+div.remind-tab{
+    /* background-color: #fdfdfd; */
+    width: fit-content;
+    margin: 0 auto;
+    border-radius: 10px;
+    font-size: .8rem;
+    padding: .5rem;
+    box-shadow: 0px 4px 10px 0px rgb(31, 31, 31, .15);
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: auto 1fr;
+}
+
+div.remind-tab span{
+    display: block;
+    align-items: center;
+    align-content: center;
+}
+
+div.remind-tab span#message{
+    word-wrap: break-word;
+    color: #1f1f1f;
+    padding: 0 .5rem;
+}
+
+div.remind-tab span#icon{
+    padding: .9rem;
+    background-image: url(/admin/assets/info.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}

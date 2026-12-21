@@ -1,0 +1,104 @@
+.modal-cont,
+.modal-cont-signup {
+    display: none;  
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 31, 31, 0.5);
+    z-index: 999;
+}
+
+/* When visible, add the .show class */
+.modal-cont.show,
+.modal-cont-signup.show {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Box Styling */
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20%;  
+    max-width: 90%;
+    background-color: rgb(255, 255, 255, .8);
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+div.head {
+    position: relative;
+    width: 100%;
+    background-color: #BDC7BC;
+    padding: 0.5rem 1rem;
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+div.icon {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+div.icon img {
+    position: relative;
+    height: auto;
+    width: 7rem;
+}
+
+div.modal-form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.4rem;
+}
+
+div.modal-form p#title {
+    font-weight: 500;
+}
+
+div.modal-form p#remind {
+    font-size: 0.85rem;
+    margin: 0.3rem 0;
+}
+
+div.modal-form p#remind span {
+    display: block;
+    color: #747474;
+}
+
+div.modal-form form input#vercode,
+div.modal-form form input#logvercode {
+    width: 15rem;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: 1px solid #969696;
+    text-align: center;
+}
+
+div.modal-form form a {
+    text-decoration: none;
+    color: #3795E4;
+    font-size: 0.85rem;
+}
+
+div.modal-form form button {
+    margin: 1rem 0;
+    padding: 0.6rem 1rem;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    background-color: #6DA06C;
+    color: white;
+    font-weight: 600;
+}
+

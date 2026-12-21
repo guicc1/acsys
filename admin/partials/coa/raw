@@ -1,0 +1,119 @@
+<!-- <div class="cont bot">
+        <p> Subsidiary Accounts </p>
+        <div class="sub-input">
+            <form method="post">
+                <span>
+                    <p>
+                        Category:
+                    </p>
+                    <p>
+                        <select name="cat" id="cat">
+                            <?php
+                            $select = "SELECT * FROM `sub_cat` ORDER BY `id`";
+                            $result = mysqli_query($conn, $select);
+
+                            if($result){
+                                if(mysqli_num_rows($result) > 0){
+                                    while($row = mysqli_fetch_assoc($result)){
+                                    ?>
+                                        <option value="<?php echo $row["cat"];?>">
+                                            <?php echo $row["sub"];?>
+                                        </option>
+                                    <?php
+                                    }
+                                }else{
+                                ?>
+                                    <option value="0">
+                                        No Categories Available
+                                    </option>
+                                <?php
+                                }
+                            }else{
+                            ?>
+                                <option value="0">
+                                    Connection Error
+                                </option>
+                            <?php
+                            }
+                            ?>
+                        </select>
+                    </p>
+                </span>
+                <span>
+                    <p>
+                        Entry:
+                    </p>
+                    <p>
+                        <select name="entry" id="entry">
+                            <?php
+                            $select = "SELECT * FROM `entry` ORDER BY `id`";
+                            $result = mysqli_query($conn, $select);
+
+                            if($result){
+                                if(mysqli_num_rows($result) > 0){
+                                    while($row = mysqli_fetch_assoc($result)){
+                                    ?>
+                                        <option value="<?php echo $row["id"];?>">
+                                            <?php echo $row["type"];?>
+                                        </option>
+                                    <?php
+                                    }
+                                }else{
+                                ?>
+                                    <option value="0">
+                                        No Data
+                                    </option>
+                                <?php
+                                }
+                            }else{
+                            ?>
+                                <option value="0">
+                                    Connection Error
+                                </option>
+                            <?php
+                            }
+                            ?>
+                        </select>
+                    </p>
+                </span>
+                <span>
+                    <p>
+                        Code:
+                    </p>
+                    <p>
+                        <input name="sub-code" id="sub-code" type="text" placeholder="e.g. 102" maxlength="3">
+                    </p>
+                </span>
+                <span>
+                    <p>
+                        Account:
+                    </p>
+
+                    <p>
+                        <input name="sub-name" id="sub-name" type="text" placeholder="e.g. Revolving Fund">
+                    </p>
+                </span>
+                <span>
+                    <p>
+                        Balance:
+                    </p>
+
+                    <p>
+                        <input name="beg-bal" id="beg-bal" class="beg-bal" type="text" placeholder="e.g. 10,000.00" value="0.00">
+                    </p>
+                </span>
+                <span id="btn">
+                    <p>
+                        <input type="submit" name="sub" value="Add">
+                    </p>
+
+                    <p>
+                        <input type="submit" name="del" value="Delete">
+                    </p>
+                </span>
+            </form>
+        </div> 
+        <div class="sub-table">
+
+        </div>
+    </div> -->

@@ -1,0 +1,30 @@
+
+# Composer Dependencies
+/vendor/
+
+# Database Backups
+/admin/partials/settings/backups/
+*.sql
+
+# Environment and Credentials
+.env
+.env.*
+!.env.example
+
+# Local Configuration
+config.local.php
+
+# IDE Settings
+/.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.old

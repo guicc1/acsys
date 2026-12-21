@@ -1,0 +1,767 @@
+div.books-cont.open{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 1fr;
+}
+
+div.book-flex{
+    display: grid;
+    gap: .8rem;
+    height: 100%;
+    grid-template-rows: 1fr auto;
+}
+
+div.books-table{
+    display: grid;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+div.panel{
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .2);
+}
+
+div.books-menu{
+    position: relative;
+    flex: .05 !important;
+    flex-basis: 20%;
+}
+
+div.table{
+    display: grid;
+    grid-template-rows: auto 1fr repeat(2, auto);
+    height: 100%;
+    grid-auto-columns: 1fr;
+}
+
+div.table table.header{
+    position: relative;
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+div.table table.header td{
+    padding: .1rem;
+}
+
+div.table table.header td:last-child{
+    text-align: right;
+}
+
+div.table table.header td:last-child{
+    font-size: .8rem;
+    margin: .2rem 0;
+
+    p:first-child{
+        font-weight: bold;
+    }
+    
+    p:last-child{
+        color: rgb(31, 31, 31, .5);
+    }
+}
+
+div.book-cont{
+    position: relative;
+    margin: .5rem 0;
+    margin-bottom: 0;
+    overflow: auto;
+    padding: 0;
+    border-radius: 5px 5px 0 0;
+    border-left: 1px solid rgb(31, 31, 31, .2);
+    border-right: 1px solid rgb(31, 31, 31, .2);
+}
+
+div.book-cont div{
+    position: relative;
+    width: fit-content;
+    height: 30dvh;
+}
+
+div.book-cont::-webkit-scrollbar {
+    width: .4rem;
+    height: .4rem;
+    background-color: transparent;
+}
+
+div.book-cont::-webkit-scrollbar-thumb {
+    border-radius: 30px;
+    background-color: rgba(91, 125, 90, 0.5);
+    border: 5px solid transparent;
+    background-clip: border-box;
+}
+
+div.book-cont::-webkit-scrollbar-track {
+    margin: 0.3rem;
+}
+
+div.table table.main-tab{
+    position: relative;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: .9rem;
+    user-select: none;
+    table-layout: fixed;
+}
+
+div.table table.main-tab thead tr{
+    position: sticky;
+    top: 0;
+    background-color: #6da06c;
+    color: white;
+    filter: drop-shadow(5px 0 0px #6da06c) drop-shadow(-5px 0 0px #6da06c);
+}
+
+div.table table.main-tab tbody tr:hover{
+    background-color: rgb(108, 160, 108, .3);
+    cursor: pointer;
+}
+
+div.table table.main-tab tbody tr.active{
+    background-color: rgb(108, 160, 108, .6);
+}
+
+div.table table.main-tab thead th{
+    font-size: .8rem;
+    padding: .4rem 1rem;
+    font-weight: normal;
+    width: 100vh;
+    white-space: nowrap;
+}
+
+div.table table.main-tab tbody td{
+    border-bottom: 1px solid rgb(31, 31, 31, .25);
+    padding: .4rem 1rem;
+    text-align: center;
+    font-size: .8rem;
+}
+
+div.table table.main-tab tbody{
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    background-clip: border-box;
+}
+
+div.table div.foot-cont{
+    position: relative;
+    margin-bottom: 0;
+    border-radius: 0 0 5px 5px;
+    border: 1px solid rgb(31, 31, 31, .2);
+}
+
+div.table div.foot-cont tbody td{
+    border-radius: 0 0 20px 20px;
+}
+
+div.table div.foot-cont td:first-child{
+    border-radius: 0 20px 0;
+}
+
+div.table div.foot-cont td:last-child{
+    border-radius: 0 15px 0 0;
+}
+
+div.table table.tab-foot{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    background-color: #F5F5F5;
+    padding: .8rem;
+    border-radius: 0 0 10px 10px;
+}
+
+div.table table.tab-foot tr td{
+    width: 100%;
+    text-align: center;
+    padding: 0.2rem;
+    font-weight: 600;
+    border: 0;
+    font-size: .9rem;
+}
+
+div.table table.tab-foot tr td#tot-dr{
+    color: #6da06c;
+}
+
+div.table table.tab-foot tr td#tot-cr{
+    color: #CC3A40;
+}
+
+div.views{
+    font-size: .8rem;
+    align-content: center;
+    text-align: right;
+    padding: .5rem 0;
+}
+
+div.views label{
+    margin: auto .2rem;
+    vertical-align: middle;
+    user-select: none;
+}
+
+div.views label input{
+    vertical-align: middle;
+    transform: scale(.7);
+}
+
+div.panel{
+    display: grid;
+    gap: .2rem;
+    padding: .5rem 1rem;
+    grid-template-columns: auto repeat(3, .5fr) .5fr .5fr .15fr repeat(4, .13fr);
+    grid-auto-flow: column;
+    user-select: none;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+    align-content: center;
+}
+
+div.panel div.controls.date{
+    display: grid;
+}
+
+div.panel div.controls p:first-child{
+    font-size: .8rem;
+    letter-spacing: .05rem;
+}
+
+div.panel div.controls.date span form{
+    display: grid;
+    grid-auto-flow: column;
+    gap: .15rem;
+    padding: .1rem 0;
+}
+
+div.panel div.controls.date span form input{
+    text-align: center;
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: 0rem .3rem;
+    padding-right: 0;
+    user-select: none;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .3);
+    font-size: .8rem;
+}
+
+div.panel div.controls.coa{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto 1fr;
+}
+
+div.panel div.controls.coa span{
+    padding: 0 .4rem;
+}
+
+div.panel div.controls.coa span select{
+    display: grid;
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: 0rem .2rem;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .3);
+    width: 100%;
+    font-size: .8rem;
+}
+
+div.panel div.controls.cat{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto 1fr;
+}
+
+div.panel div.controls.cat span{
+    padding: 0 .4rem;
+}
+
+div.panel div.controls.cat span select{
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: 0rem .2rem;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .3);
+    width: 100%;
+    font-size: .8rem;
+}
+
+div.panel div.controls.subcoa{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto 1fr;
+}
+
+div.panel div.controls.subcoa span{
+    padding: 0 .4rem;
+}
+
+div.panel div.controls.transac{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: .9fr 1fr;
+}
+
+div.panel div.controls.transac span{
+    padding: 0 .4rem;
+}
+
+div.panel div.controls.transac span input{
+    border-radius: 10px;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: .1rem .6rem;
+    outline: none;
+    font-size: .8rem;
+    width: 100%;
+    box-shadow: inset 0 1px 3px rgb(31, 31, 31, .3);
+}
+
+div.panel div.controls.subcoa span select{
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: 0rem .2rem;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .3);
+    width: 100%;
+    font-size: .8rem;
+}
+
+div.panel div.controls.input{
+    display: grid;
+    grid-auto-flow: row;
+}
+
+div.panel div.controls.input span{
+    padding: 0 .4rem;
+}
+
+div.panel div.controls.input span input{
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(31, 31, 31, .5);
+    padding: .1rem .6rem;
+    box-shadow: inset 0 1px 3px rgb(31, 31, 31, .3);
+    width: 100%;
+    font-size: .8rem;
+    text-align: right;
+}
+
+div.panel div.controls.part{
+    position: relative;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    padding: 0;
+}
+
+div.panel div.controls.part span{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: .35rem ;
+    background-color: #1f1f1f;
+    align-content: center;
+    max-width: 2rem;
+    border-radius: 100%;
+    cursor: pointer;
+    justify-items: center;
+
+}
+
+div.panel div.controls.part form {
+    display: none;
+    position: fixed;
+    top: 75%;
+    right: 14%;
+    height: auto;
+}
+
+div.panel div.controls.part textarea {
+    resize: none;
+    padding: .4rem;
+    border-radius: 10px;
+    font-size: .8rem;
+    outline: none;
+    width: 15rem;
+}
+
+div.panel div.controls.part p{
+    font-size: .5rem;
+    text-align: center;
+    user-select: none;
+}
+
+div.panel div.controls.toggle{
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-rows: auto 1fr;
+    padding: 0;
+}
+
+div.panel div.controls.toggle span:first-child{
+    display: grid;
+    grid-auto-flow: column;
+    gap: .3rem;
+    height: fit-content;
+
+}
+
+div.panel div.controls.toggle span:first-child p{
+    font-size: .6rem;
+    font-weight: 600;
+    user-select: none;
+    letter-spacing: 0;
+}
+
+div.panel div.controls.toggle span:first-child p:first-child{
+    color: #6da06c;
+}
+
+div.panel div.controls.toggle span:first-child p:last-child{
+    color: #CC3A40;
+}
+
+div.panel div.controls.toggle span:last-child{
+    border-radius: 30px;
+    width: 3.4rem;
+    margin: 0 auto;
+    height: fit-content;
+    padding: .14rem 0;
+}
+
+div.panel div.controls.toggle span:last-child div.toggle{
+    position: relative;
+    background-color: #6da06c;
+    border-radius: 30px;
+    align-content: center;
+    user-select: none;
+    width: 3.1rem;
+    padding: .1rem .15rem;
+    margin: 0 auto;
+    align-items: center;
+    align-content: center;
+    border: 2px solid black;
+    display: grid;
+    grid-auto-rows: auto;
+    grid-auto-columns: auto;
+    /* justify-content: end;
+    justify-items: end; */
+}
+
+div.panel div.controls.toggle span:last-child div.toggle div.tog-btn{
+    position: relative;
+    background-color: #1f1f1f;
+    width: fit-content;
+    height: 100%;
+    padding: .3rem .45rem;
+    border-radius: 30px;
+    align-self: center;
+    font-size: .6rem;
+    font-weight: 400;
+    color: white;
+    user-select: none;
+    transition: all .1s ease-in-out;
+    float: left;
+}
+
+div.panel div.controls.toggle span:last-child div.toggle div.tog-btn.toggled{
+    justify-self: end;
+}
+
+div.panel div.controls.add{
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: .1rem;
+}
+
+div.panel div.controls.add span{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    max-width: 1.6rem;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+div.panel div.controls.add p{
+    font-size: .5rem;
+    text-align: center;
+    user-select: none;
+}
+
+div.panel div.controls.clr{
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: .1rem;
+}
+
+div.panel div.controls.clr span{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    max-width: 1.6rem;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+div.panel div.controls.clr p{
+    font-size: .5rem;
+    text-align: center;
+    user-select: none;
+}
+
+div.panel div.controls.rem{
+    position: relative;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: .1rem;
+}
+
+div.panel div.controls.rem span{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    max-width: 1.6rem;
+    border-radius: 100%;
+    cursor: pointer;
+    padding: .05rem;
+}
+
+div.panel div.controls.rem span img{
+    position: relative;
+    user-select: none;
+}
+
+div.panel div.controls.rem p{
+    font-size: .5rem;
+    text-align: center;
+    user-select: none;
+}
+
+div.books-menu{
+    display: grid;
+    text-align: right;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    padding: 1rem;
+    user-select: none;
+}
+
+div.books-menu div.menu{
+    display: grid;
+    gap: 1rem;
+    right: .5rem;
+    margin-bottom: 5rem;
+    position: fixed;
+}
+
+div.books-menu div.menu > div p:first-child{
+    position: relative;
+    font-size: .7rem;
+    padding: .3rem 0;
+    text-align: center;
+    margin: 0 .3rem;
+}
+
+div.books-menu div.journals{
+    display: grid;
+    /* grid-template-rows: auto 1fr; */
+    justify-items: end;
+}
+
+div.books-menu div.journals ul{
+    display: grid;
+    list-style: none;
+    text-align: right;
+    width: fit-content;
+    justify-items: end;
+    gap: .1rem;
+}
+
+div.books-menu div.journals ul li{
+    display: grid;
+    grid-auto-flow: column;
+    gap: .3rem;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    /* grid-template-columns: auto 1fr auto; */
+}
+
+div.books-menu div.journals ul li p{
+    display: none;
+}
+
+div.books-menu div.journals ul a{
+    display: grid;
+    font-size: .65rem;
+    background-color: transparent;
+    padding: .2rem;
+    align-content: center;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+}
+
+
+div.books-menu div.journals ul a span.arrow{
+    background-image: url(/admin/assets/leftarrow.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    padding: .5rem .2rem;
+    display: none;
+}
+
+div.books-menu div.journals ul a span.btn{
+    background-color: rgb(31, 31, 31, .85);
+    padding: 1rem;
+    border-radius: 30px;
+    border: 4px solid white;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    box-shadow: 0 2px 4px rgb(0, 0, 0, .3);
+}
+
+div.books-menu div.entries{
+    display: grid;
+    justify-items: end;
+}
+
+div.books-menu div.entries ul{
+    display: grid;
+    list-style: none;
+    text-align: right;
+    width: fit-content;
+    justify-items: end;
+}
+
+div.books-menu div.entries ul li{
+    display: grid;
+    grid-auto-flow: column;
+    gap: .3rem;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    width: fit-content;
+}
+
+div.books-menu div.entries ul li p{
+    display: none;
+}
+
+div.books-menu div.entries ul a{
+    display: grid;
+    font-size: .65rem;
+    background-color: transparent;
+    padding: .2rem;
+    align-content: center;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+}
+
+div.books-menu div.entries ul a span.arrow{
+    background-image: url(/admin/assets/leftarrow.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    padding: .5rem .2rem;
+    display: none;
+}
+
+div.books-menu div.entries ul a span.btn{
+    background-color: #1f1f1f;
+    padding: 1rem;
+    border-radius: 30px;
+    border: 4px solid white;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    box-shadow: 0 2px 4px rgb(0, 0, 0, .3);
+}
+
+/* icons */
+
+div.books-menu div.journals ul a span.btn.gen{
+    background-image: url(/admin/assets/gen.png);
+    background-size: 65% !important;
+}
+
+div.books-menu div.journals ul a span.btn.sales{
+    background-image: url(/admin/assets/sales.png);
+}
+
+div.books-menu div.journals ul a span.btn.receipt{
+    background-image: url(/admin/assets/receipt.png);
+}
+
+div.books-menu div.journals ul a span.btn.purchase{
+    background-image: url(/admin/assets/purchase.png);
+}
+
+div.books-menu div.journals ul a span.btn.disb{
+    background-image: url(/admin/assets/disburse.png);
+}
+
+div.books-menu div.entries ul a span.btn.pur-entry{
+    background-image: url(/admin/assets/pur-entry.png);
+    background-size: 70% !important;
+}
+
+div.books-menu div.entries ul a span.btn.sale-entry{
+    background-image: url(/admin/assets/sale-entry.png);
+}
+
+
+div.books-menu div.journals ul a.open,
+div.books-menu div.entries ul a.open{
+    background-color: #1f1f1f;
+    box-shadow: 0 0 3px rgb(31, 31, 31, .5);
+    width: 9.1rem;
+
+    span.arrow{
+        display: block;
+    }
+
+    div.books-menu div.journals{
+        justify-items: end;
+    }
+
+    li p{
+        display: block;
+    }
+
+    li span.btn{
+        background-color: transparent;
+        box-shadow: none;
+    }
+
+    li{
+        grid-template-columns: auto 1fr auto;
+        width: 100%;
+    }
+}
+
+div.books-menu div.journals ul a.active,
+div.books-menu div.entries ul a.active{
+
+    li span.btn{
+        background-color: #6da06c;
+        box-shadow: none;
+        box-shadow: 0 0 3px rgb(31, 31, 31, .5);
+    }
+}

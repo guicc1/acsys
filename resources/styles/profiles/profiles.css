@@ -1,0 +1,684 @@
+/* body{
+    height: 100%;
+}
+
+div.title-cont{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #f1f1f1;
+} */
+
+.clientprofile-cont {
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+}
+
+.clientprofile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 85px; /* Set a fixed height */
+    padding: 1rem 0; /* Adjust padding for spacing */
+    max-width: 95%; 
+    margin: 0 auto;
+    position: sticky;
+    top: 0;
+    background-color: #f1f1f1;
+    z-index: 50;
+}
+
+
+/* start kim */
+.clientsideinfo-leftsec {
+    align-content: center;
+}
+
+/* Container name */
+.adminprof-titlehead {
+    flex: 1;
+}
+
+.adminprof-titlehead p {
+    font-size: 2rem;
+    color: #6DA06C;
+    margin-top: -10px;
+    margin-left: 2rem; 
+}
+
+/* Right-side container (Search bar + Notification bell) */
+.adminprof-header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Search Bar */
+.adminprof-searchbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.adminprof-searchbar input {
+    padding: 0.5rem 2.5rem 0.5rem 0.8rem; 
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 400px;
+}
+
+/* Search Icon Inside Input */
+.adminprof-searchbar i {
+    position: absolute;
+    right: 10px;
+    font-size: 1.2rem;
+    color: black;
+    cursor: pointer;
+}
+
+/* Notification Bell */
+.adminprof-notif-bell i {
+    font-size: 1.5rem;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out;
+}
+
+.adminprof-notif-bell i:hover {
+    color: #6DA06C;
+}
+
+
+
+.clientinfo-content {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+    border-radius: 10px;
+    background: #fff;
+    border-top: 3px solid #6DA06C;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 85%;
+    margin: auto;
+    /* margin-top: 10px; */
+    position: relative;
+}
+
+/* end kim */
+
+/* Client ID */
+.clientprof-id {
+    grid-column: 1 / span 3;
+    font-weight: 100;
+    font-size: 1Rem;
+}
+
+/* Client Avatar Section */
+.clientside-avatar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.clientside-avatar i {
+    font-size: 10rem;
+    color: #6DA06C;
+}
+
+.client-tin-info {
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers the child elements horizontally */
+    justify-content: center; /* Centers the child elements vertically */
+    font-size: 16px;
+}
+  
+.client-tin-info .client-tins {
+    width: 70%;
+    padding: 8px;
+    border: 2px solid #969696;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease-in-out;
+}
+
+
+
+/* Personal Information */
+.clientside-details {
+    grid-column: 2 / span 1;
+}
+
+.clientdetails-title {
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #5B7D5A;
+}
+
+/* Contract Details */
+.clientsideinfo-rightsec {
+    grid-column: 3 / span 1;
+}
+
+.clientcontract-title {
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #5B7D5A;
+}
+/* startkim */
+/* Information Items */
+/* .clientside-info-item {
+    margin: 0.5rem 0;
+} */
+
+.clientside-info-item label {
+    font-size: 15px;
+    color: #747474;
+    display: block;
+}
+
+/* Email with Check Icon */
+.email-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bxs-check-circle {
+    font-size: 1.2rem;
+    color: #4CA745;
+}
+
+/* Edit Button */
+.clientprof-editbtn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+.editbtn-clients {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #6DA06C;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.cancelbtn-clients {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #be0000;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+
+.cancelbtn-clients:hover {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #ff4f4f;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+/* View Button */
+.clientprof-viewbtn {
+    width: 100px;
+    padding: 0.5rem 0.5rem;
+    border: none;
+    color: #fff;
+    border-radius: 20px;
+    background-color: #5CB4FD;
+}
+
+/* Add Business Button */
+.clientprof-addbusiness-btn {
+    text-align: left;
+    margin-top: 1rem;
+    margin-left: 9rem;
+}
+
+.addbusinessbtn-clientprof {
+    display: flex;
+    align-items: center;
+    gap: 6px; /* Adds spacing between icon and text */
+    padding: 0.5rem 1.5rem;
+    background: #6DA06C;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 15%;
+}
+
+/* Style for the plus icon */
+.addbusinessbtn-clientprof i {
+    font-size: 1.2rem; /* Adjust size if needed */
+}
+
+
+/* Business Profile Title */
+.sec-title {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1.5rem;
+    color: #5B7D5A;
+}
+
+/* Business Info Container */
+
+.business-info-cont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 2rem;
+    background: white;
+    border-top: 3px solid #6DA06C;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 75%;
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+}
+
+.clientsideprof-editbtn, .clientsideprof-delbtn {
+    width: 30px; 
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1rem; 
+    cursor: pointer;
+}
+
+.clientsideprof-updatebtn{
+    width: 30px; 
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1rem; 
+    cursor: pointer;
+    background-color: #6DA06C;
+}
+
+
+
+/* Edit Button (Green) */
+.clientsideprof-editbtn {
+    background-color: #6DA06C;
+    color: white; 
+}
+
+.clientsideprof-editbtn:hover {
+    background-color: #5a8959; 
+    transform: scale(1.1);
+}
+
+
+
+/* Delete Button (Red) */
+.clientsideprof-delbtn {
+    background-color: #6DA06C;
+}
+
+.clientsideprof-delbtn:hover {
+    background-color: darkred; 
+    transform: scale(1.1);
+}
+
+
+
+/* Business Information Items */
+.business-info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.business-info-item label {
+    font-weight: normal;
+    color: #555;
+}
+
+/* Business Name - Centered */
+.business-info-item:first-child {
+    grid-column: 1 / span 2;
+}
+
+/* Edit and Delete Buttons */
+.clientsideprof-editbtn,
+.clientsideprof-delbtn {
+    position: absolute;
+    top: 1rem;
+    right: 4rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.clientsideprof-delbtn {
+    right: 1rem;
+    color: red;
+}
+
+/* Business Profile Input Fields */
+/* stark kim */
+.edit-input {
+    width: 70%;
+    padding: 0 10px;
+    border: 2px solid #969696;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease-in-out;
+    color: black;
+}
+
+.edit-input:focus {
+    border-color: #0056b3;
+    outline: none;
+    background-color: white;
+}
+.update-clientsbtn{
+    background: #5CB4FD;
+    padding: 0.5rem 1rem;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.clientside-avatar .user-avatar { 
+    width: 200px; /* Increase size */
+    height: 200px; /* Increase size */
+    border-radius: 50%; /* Keeps it circular */
+    object-fit: cover;
+    cursor: pointer;
+    border: 3px solid #ccc; /* Optional: Adds a border around the circle */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional: Adds a subtle shadow */
+}
+
+
+/* NEW CONTAINER */
+.businessdata-container {
+    width: 75%;
+    margin: auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px; /* Adds space below each container */
+}
+
+.businessdata-container label {
+    font-weight: normal;
+    color: #555; /* Change label color */
+    display: block;
+}
+
+.business-buttonhandler {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.round-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+.editbus-btn {
+    background: url('/assets/white-pencils.png') no-repeat center center;
+    background-size: 60%; /* Adjust to fit the button */
+    background-color: #4CAF50; /* Green background */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* transition: 0.3s; */
+}
+
+.editbus-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.deletebus-btn {
+    background: url('/assets/trashbin.png') no-repeat center center;
+    background-size: 70%; /* Adjust to fit the button */
+    background-color: #f44336; /* Red background */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.busupdate-btn{
+    background: #5CB4FD;
+    padding: 0.5rem 1rem;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+
+.deletebus-btn:hover {
+    background-color: #d32f2f; /* Change ONLY background color */
+}
+
+.business-uppermiddle-section {
+    text-align: center;
+}
+.uppermiddle-input-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.uppermiddle-input-container input {
+    width: 30%;
+    padding: 10px;
+    border: 2px solid #969696;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease-in-out;
+    display: block;
+    text-align: center;
+}
+.business-left-right {
+    display: flex;
+    justify-content: center; /* Centers the left and right sections */
+    gap: 6px; /* Reduce the gap slightly */
+}
+
+.business-left-section, .business-right-section {
+    width: 40%; /* Reduce width slightly for a more compressed look */
+    text-align: center; /* Center labels and input containers */
+}
+
+.input-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.input-container input {
+    width: 70%;
+    padding: 10px;
+    border: 2px solid #969696;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease-in-out;
+    display: block;
+    text-align: center;
+}
+
+.input-container select {
+    width: 70%;
+    padding: 10px;
+    border: 2px solid #969696;
+    border-radius: 20px;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease-in-out;
+    display: block;
+    text-align: center;
+    appearance: none; /* Removes default dropdown arrow (for custom styling) */
+}
+
+/* Change border color on focus */
+.input-container select:focus {
+    border-color: #4CAF50;
+}
+
+.input-container input:focus {
+    border-color: #4CAF50; /* Highlight on focus */
+}
+
+/* start kim */
+/* Add Business Modals CSS */
+
+.addbus-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.addbus-modal-content {
+    background-color: #fff;
+    padding: 2rem;
+    width: 400px;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.addbus-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background-color: transparent;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center; /* Center icon inside */
+    justify-content: center; /* Center icon inside */
+}
+
+.addbus-close:hover {
+    background-color: #ff4d4d;
+    color: white;
+    transform: scale(1.1);
+}
+
+
+/* Form Elements */
+#Busname, #Busadd, #Busbcode, #Buscat, #BustinSelector, #bustinField, #Bustin, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+input:focus, select:focus {
+    border-color: #6DA06C;
+    box-shadow: 0 0 5px rgba(109, 160, 108, 0.5);
+}
+
+/* Add Business Button */
+#addbus-btn {
+    background-color: #6DA06C;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background 0.3s;
+}
+#addbus-btn:hover {
+    background-color: #5A8C5B;
+}
+
+/* Cancel Button */
+
+.cancelbtns-clients{
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #be0000;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.cancelbtns-clients:hover {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #ff4f4f;
+    color: white;
+    border-radius: 20px;
+    width: 100px;
+    cursor: pointer;
+}

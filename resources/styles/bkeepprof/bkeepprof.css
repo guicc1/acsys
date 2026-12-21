@@ -1,0 +1,206 @@
+.content-cont {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Top Section: Left & Right Panels Side-by-Side */
+.bkeeper-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap; /* Prevents overflow */
+}
+
+/* Left & Right Panels */
+.bkeeper-prof-left,
+.bkeeper-prof-right {
+    width: 48%;
+    background: #fff;
+    padding: 12px;
+    border-top: 3px solid #6DA06C;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Profile Header */
+.bkeeper-prof-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.bkeeper-prof-buttonact{
+    align-items: flex-end;
+    display: flex;
+    gap: 5px;
+}
+/* Edit Button */
+.bkeeper-editbtn {
+    background: #6DA06C;
+    color: white;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.bkeeper-updtbtn {
+    background: #5CB4FD;
+    color: white;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.bkeeper-cancelbtn {
+    background: #be0000;
+    color: white;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.bkeeper-cancelbtn:hover {
+    background: #ff4f4f;
+}
+
+
+/* Labels & Input Fields */
+.bkeeper-prof-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5px 0;
+    width: 100%; /* Ensure the container spans full width */
+}
+
+.bkeeper-prof-info label {
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 3px;
+}
+
+.bkeeper-prof-info p {
+    font-size: 1rem;
+    margin: 0;
+    width: 100%;
+}
+
+/* Email & Password Row (with Icon) */
+.bkeeper-input-group {
+    display: flex;
+    align-items: center;
+    width: 100%; /* Ensures group spans full width */
+    max-width: 270px; /* Matches input field width */
+}
+
+.bkeeper-input-group p {
+    flex-grow: 1; /* Ensures text takes available space */
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+.bkeeper-prof-info input {
+    flex-grow: 1; /* Allows input to expand */
+    border: none; /* Adds a subtle border */
+    background: transparent;
+    width: 100%; /* Makes inputs take full width of the container */
+    max-width: 270px; /* Ensures they are not too wide on larger screens */
+    padding: 2px;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+/* Icons */
+.bkeeper-input-group i {
+    margin-left: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #4CA745;
+}
+
+/* Titles */
+.bkeeper-prof-title,
+.bkeeper-right-title {
+    font-size: 1.4rem;
+    color: #5B7D5A;
+    font-weight: normal;
+}
+
+/* Business Profile Section */
+h2 {
+    text-align: center;
+    font-weight: normal;
+    margin: 1rem 0 1rem 0;
+    font-size: 1.8rem;
+    color: #6DA06C;
+}
+
+/* Business Profile Box */
+.bkeeper-businesscont {
+    width: 90%;
+    max-width: 1000px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    border-top: 3px solid #6DA06C;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Centered Business Name */
+.bkeeper-business-name {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Business Info Container */
+.bkeeper-businessinfo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Left & Right Sections */
+.bkeeper-business-left,
+.bkeeper-business-right {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 48%;
+}
+
+/* Labels */
+.bkeeper-businessinfo label {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Data */
+.bkeeper-businessinfo p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Media Queries for Responsive Adjustments */
+

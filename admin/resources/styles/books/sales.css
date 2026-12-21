@@ -1,0 +1,93 @@
+div.trans{
+    position: relative;
+    height: fit-content;
+    width: min-content;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    align-self: center;
+}
+
+div.trans > p:first-child{
+    text-align: center;
+    margin: .5rem 0;
+    margin-top: 0;
+    font-weight: 600;
+    color: #6da06c;
+    font-size: 1.1rem;
+}
+
+div.trans form p{
+    /* display: grid;
+    grid-template-columns: .3fr 1fr;
+    grid-auto-flow: column; */
+    /* margin: .5rem 0; */
+    font-size: .8rem;
+}
+
+div.trans form p input{
+    border-radius: 5px;
+    padding: .2rem .5rem;
+    border: 1px solid rgb(31, 31, 31, .25);
+}
+
+div.trans form span{
+    background-color: #1f1f1f;
+    color: white;
+    padding: .5rem 1.5rem;
+    width: fit-content;
+    border-radius: 5px;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+}
+
+div.trans form span#rem{
+    grid-column: 3;
+    background-color: #cc403c;
+}
+
+div.trans form span:hover{
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .5);
+}
+
+div.title.sales{
+    display: grid;
+    grid-auto-flow: column;
+    height: fit-content;
+    font-size: .8rem;
+    padding: .5rem 0;
+}
+
+div.title.sales p:last-child{
+    text-align: right;
+}
+
+
+div.trans form{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: .5rem;
+    justify-content: center;
+    justify-items: center;
+}
+
+div.trans form input.numbers{
+    text-align: right;
+}
+
+div.trans form p:last-child{
+    display: grid;
+    margin-top: 1rem !important;
+    margin: .3rem 0;
+    grid-column: 1 / span 2;
+    height: fit-content;
+}
+
+div.trans form p{
+    display: grid;
+}
+
+div.trans form p label{
+    padding-bottom: .2rem;
+}

@@ -1,0 +1,267 @@
+.content-cont {
+    display: grid;
+    /* justify-content: center; */
+    padding: 1.5dvh 0;
+    padding-bottom: 5.5dvh;
+    padding-right: 1.5dvh;
+    margin: 0;
+    align-items: unset !important;
+    align-content: unset !important;
+}
+
+/* Grid Layout: Left (form+buttons) is compact, Right (report) takes full space */
+.grid {
+    display: grid;
+    grid-template-columns: auto 1fr; /* Left side is small, Right side takes full space */
+    gap: 1.5dvh;
+}
+
+/* Left Section (Inputs + Buttons) */
+.left-section {
+    position: relative;
+    display: grid;
+    gap: 1.5dvh;
+    grid-template-rows: auto 1fr;
+}
+
+.space-y-4{
+    display: grid;
+    gap: 1dvh;
+}
+
+.space-y-4 div.relative{
+    display: grid;
+}
+
+/* Form Container */
+.container {
+    position: relative;
+    display: grid;
+    height: min-content;
+    background-color: white;
+    border-radius: 1dvh;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 3dvh;
+}
+
+.space-y-2{
+    display: grid;
+    gap: 1dvh;
+    font-size: 1.8dvh;
+}
+
+/* Buttons Container */
+.containerbutton {
+    display: grid;
+    background-color: white;
+    padding: 2dvh;
+    border-radius: 1dvh;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Input & Select Styling */
+.input, .select {
+    /* width: 100%; */
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Report Buttons */
+.report-button {
+    background-color: #F5F5F5;
+    color: #000000;
+    font-size: 2.4dvh;
+    text-align: left;
+    padding: 1dvh 3dvh;
+    border-radius: 1dvh;
+    cursor: pointer;
+    border: 1px solid #0000004D;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25); /* 25% black drop shadow */
+}
+
+
+.report-button:hover {
+    background-color: #6DA06C;
+    /* border: none; */
+    color: white;
+}
+
+/* Report Viewer (Right Side - Full Size) */
+.report-viewer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+/* Report Box: Full Width */
+.report-box {
+    flex-grow: 1;
+    background-color: white;
+    border: 4px solid #7AAE79;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    color: #969696;
+    padding: 10px 0;
+    font-size: 18px;
+    width: 100%;
+    height: 70dvh;
+    overflow: auto;
+    text-align: center;
+    
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.download-button, .print-button {
+    font-size: 16px;
+    padding: 8px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.download-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.print-button {
+    background-color: #4CA745;
+    color: white;
+}
+
+.download-button:hover {
+    background-color: #2563eb;
+}
+
+.print-button:hover {
+    background-color: #228B22;
+}
+
+
+.disabled-buttons {
+    /* pointer-events: none;  */
+    opacity: 0.5; /* Reduce visibility to indicate disabled state */
+    transition: opacity 0.3s ease;
+    cursor: not-allowed; /* Show "not allowed" cursor */ 
+    display: grid;
+}
+
+
+
+.balance-sheet-container, .cash-flow-container, .income-statement-container, .changes-equity-container, .general-journal-container, .general-ledger-container {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+
+
+
+
+h2 {
+    color: #6DA06C;
+    margin-bottom: 5px;
+}
+
+.report-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin: auto;
+    color: #1f1f1f;
+}
+
+.report-date {
+    font-style: italic;
+    margin: auto;
+    color: #1f1f1f;
+}
+
+.section {
+    margin-top: 20px;
+    text-align: left;
+}
+
+h3 {
+    /* margin-bottom: 5px; */
+    color: #333;
+    font-weight: bold;
+    
+}
+
+h4 {
+    /* margin-bottom: 5px; */
+    color: #333;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 8px;
+    text-align: right;
+    color: #1f1f1f;
+}
+
+td:first-child {
+    text-align: left;
+}
+
+.total-row {
+    font-weight: bold;
+    
+}
+
+.final-total-row{
+    font-weight: bold;
+    background-color: #F1F9F1;
+    border-top: 2px solid black;
+}
+
+.final-total {
+    font-weight: bold;
+    border-top: 2px solid black;
+    background-color: #F1F9F1;
+}
+
+hr {
+    border: 1px solid black;
+}
+
+
+
+
+.report-box::-webkit-scrollbar {
+    width: .4rem;
+    background-color: transparent;
+}
+
+.report-box::-webkit-scrollbar-thumb {
+    border-radius: 30px;
+    background-color: rgba(91, 125, 90, 0.5);
+    border: 5px solid transparent;
+    background-clip: border-box;
+}
+
+.report-box::-webkit-scrollbar-track {
+    margin: 1rem;
+}

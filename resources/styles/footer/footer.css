@@ -1,0 +1,28 @@
+div.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #BDC7BC;
+    display: flex;
+    align-items: center; /* Ensures elements align properly */
+    padding: .2rem;
+}
+
+div.footer span {
+    display: block;
+    align-items: center; /* Centers content inside the span */
+    height: 100%;
+    width: 100%;
+    font-size: .8rem;
+    margin: auto .6rem;
+}
+
+div.footer span:last-child{
+    text-align: right;
+    margin: 0;
+}
+
+div.footer span.logo img {
+    height: 1.2rem;
+    vertical-align: middle;
+}

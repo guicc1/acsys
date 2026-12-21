@@ -1,0 +1,285 @@
+div.cont{
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+}
+
+div.tabs:not(.left){
+    flex: 1;
+}
+
+div.left{
+    position: relative;
+    background: url(/assets/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0% 50%;
+    /* justify-content: center; */
+    align-content: center;
+    width: 31.25%;
+}
+
+div.left ul{
+    position: relative;
+    list-style: none;
+    text-align: left;
+    float: right;
+    right: .5rem;
+    align-items: center;
+}
+
+div.left div.switch{
+    position: absolute;
+    background-color: white;
+    width: 5.2rem;
+    height: 2.4rem;
+    right: 0;
+    border-radius: 25px 0 0 25px;
+    /* margin-top: .9rem; */
+}
+
+div.left div.switch::before{
+    position: absolute;
+    content: '';
+    width: 15px;
+    height: 15px;
+    z-index: 10;
+    top: -15px;
+    right: 0px;
+    border-bottom-right-radius: 18px 18px;
+    box-shadow: 3px 3px 0 2px white;
+}
+
+div.left div.switch::after{
+    position: absolute;
+    content: '';
+    width: 15px;
+    height: 15px;
+    z-index: 10;
+    bottom: -15px;
+    right: 0px;
+    border-top-right-radius: 18px 18px;
+    box-shadow: 3px -3px 0 2px white;
+}
+
+div.left ul a{
+    position: relative;
+    display: block;
+    text-decoration: none;
+    color: white;
+    outline: none;
+    height: 2.4rem;
+    align-content: center;
+}
+
+div.left ul a.active{
+    color: black;
+    transition: all .3s ease-in-out;
+}
+
+div.right{
+    position: relative;
+    background-color: white;
+}
+
+
+.logos {
+    position: fixed;
+    margin: 1rem 0;
+    right: 0;
+    height: 4rem;
+    width: 100%;
+    background-image: url(/assets/acsys-admin.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+}
+/* start kim */
+/* Form Box */
+.form-box.login {
+    position: absolute;
+    left: 50%;
+    top: 25vh;
+    transform: translateX(-50%);
+    width: 100%;
+    /* max-width: 400px; */
+    background: white;
+    padding: 30px;
+    /*box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);*/
+    border-radius: 10px;
+    text-align: center;
+}
+
+.form-box.login form{
+    min-width: 400px;
+    width: 60%;
+    margin: 0 auto;
+}
+
+/* Input Fields */
+.form-box.login .input-box {
+    position: relative;
+    /* width: 90%; */
+    /* max-width: 350px; */
+    margin: 30px auto;
+    border-bottom: 1px solid #969696;
+    
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 3px;
+}
+.form-box.login .input-box input::placeholder {
+    color: rgb(31, 31, 31, .7);
+    font-size: 2.8dvh;
+    font-weight: 500; 
+}
+
+.form-box.login .input-box i {
+    margin-left: 20px;
+    font-size: 2.8dvh;
+    color: #6DA06C;
+}
+
+.form-box.login .input-box input {
+    flex: 1;
+    padding: 13px;
+    background: white;
+    border: none;
+    outline: none;
+    font-size: 2.8dvh;
+    color: black;
+    font-weight: 500;
+    border-radius: 30px;
+}
+
+/* Eye icon styling */
+.form-box.login .input-box .eye-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    cursor: pointer;
+    color: #6DA06C;
+}
+
+/* Forgot Link */
+.form-box.login .forgot-link {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+.form-box.login .forgot-link a {
+    font-size: 14px;
+    color: #6DA06C;
+    text-decoration: none;
+}
+
+/* Login Button */
+.form-box.login .btn {
+    width: 150px;
+    padding: 10px 25px;
+    height: 48px;
+    background: #6DA06C;
+    border-radius: 60px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.form-box.login .btn:hover {
+    background: #5a8f5a;
+    font-weight: 600;
+}
+
+/* Wrapper for Forgot Password & Login Button */
+.form-box.login .action-row {
+    display: flex;
+    justify-content: space-between; /* Places items at both ends */
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Forgot Password Link */
+.form-box.login .forgot-link {
+    margin: 0;
+}
+
+
+
+@media (max-width: 480px) {
+    .form-box.login,
+    .form-box.register {
+        width: 95%;
+        max-width: 350px;
+        top: 15vh;
+        padding: 20px;
+    }
+
+    .form-box.login .input-box,
+    .form-box.register .input-box {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .form-box.login .input-box input,
+    .form-box.register .input-box input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .form-box.login .btn,
+    .form-box.register .btn {
+        font-size: 16px;
+        height: 45px;
+    }
+    
+    .send-code-btn {
+        font-size: 12px;
+        padding: 4px 8px;
+        right: 5px;
+    }
+
+
+    .social-icons a {
+        font-size: 20px;
+        padding: 8px;
+    }
+}
+
+
+
+/* Medium devices (tablets, 600px to 1024px) */
+@media (max-width: 1024px) {
+    .form-box.login {
+        width: 80%;
+        max-width: 380px;
+        top: 20vh;
+        padding: 25px;
+    }
+
+    .form-box.login .input-box{
+        width: 100%;
+    }
+
+    .form-box.login .btn {
+        font-size: 18px;
+        height: 48px;
+    }
+}
+
+/* Large devices (desktops, 1025px and above) */
+@media (max-width: 1025px) {
+    .form-box.login{
+        width: 60%;
+        max-width: 400px;
+        top: 20vh;
+    }
+}

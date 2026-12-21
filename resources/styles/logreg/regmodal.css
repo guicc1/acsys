@@ -1,0 +1,271 @@
+div.reg-modal{
+    position: absolute;
+    display: none;
+    /* display: grid; */
+    width: 100%;
+    height: 100%;
+    background-color: rgb(31, 31, 31, .8);
+    z-index: 9999;
+    padding: 10dvh;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+div.mod-cont{
+    background-color: rgb(255, 255, 255, .85);
+    display: grid;
+    border-radius: 0 0 2dvh 2dvh;
+    height: min-content;
+    width: min-content;
+    padding: 0 0 3vh 0;
+    justify-self: center;
+}
+
+div.mod-cont span#mod-head{
+    background-color: #BDC7BC;
+    padding: 1dvh 3dvh;
+    font-size: 2.8dvh;
+    font-weight: 500;
+}
+
+div.mod-cont form{
+    position: relative;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+    justify-content: center;
+    padding: 3vh;
+}
+
+div.mod-cont form span#line{
+    padding: .2vh;
+    background-color: rgb(31, 31, 31, .05);
+    height: 100%;
+    margin: 0 2vh;
+    margin-top: 6vh;
+}
+
+div.mod-cont div.mod-left span.left-head{
+    font-size: 2.9dvh;
+    padding: 1.5dvh;
+    text-align: center;
+    color: #5B7D5A;
+    font-weight: 600;
+}
+
+div.mod-cont div.mod-left span.subhead{
+    font-size: 2.6dvh;
+    padding: 1.5dvh 1dvh;
+    text-align: left;
+    color: rgb(31, 31, 31, .8);
+    font-weight: normal;
+}
+
+div.mod-cont div.mod-left span.subhead span:first-child{
+    color: #747474;
+}
+
+div.mod-cont div.mod-left div.user{
+    display: grid;
+    padding: 1.5dvh;
+    padding-top: 3.5vh;
+    background-color: white;
+    width: min-content;
+    border-radius: 1.2dvh;
+}
+
+div.mod-cont div.mod-left div.pic{
+    position: absolute;
+    display: grid;
+    top: 11dvh;
+    justify-self: center;
+    background-color: white;
+    border-radius: 10vh;
+    z-index: 1;
+    padding: 1vh;
+}
+
+div.mod-cont div.mod-left div.pic input[type=file]{
+    display: none;
+}
+
+div.mod-cont div.mod-left div.user label[for=pic]{
+    position: relative;
+    background-image: url(/assets/acc.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 9dvh;
+    display: grid;
+    width: 10vh;
+    height: 10vh;
+    border-radius: 10vh;
+}
+
+div.mod-cont div.mod-left div.user label span{
+    position: absolute;
+    display: none;
+    width: min-content;
+    border-radius: 50px;
+    background-color: rgb(31, 31, 31, .9);
+    color: white;
+    font-size: 2vh;
+    width: 10vh;
+    height: 10vh;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+div.mod-cont div.mod-left div.user div.form{
+    position: relative;
+    display: grid;
+    width: min-content;
+    height: min-content;
+    padding: 3vh 2vh;
+    justify-self: center;
+    white-space: nowrap;
+    gap: 3vh;
+    font-size: 2.7vh;
+}
+
+div.mod-cont div.mod-left div.user div.form p{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1vh;
+}
+
+div.mod-cont div.mod-left div.user div.form p span,
+div.mod-cont div.mod-left div.user div.form p label{
+    color: #747474;
+}
+
+div.mod-cont div.mod-left div.user div.form input[type=text]{
+    border-radius: 5vh;
+    font-size: 2.7dvh;
+    padding: 0dvh 1.5dvh;
+    border: .1vh solid rgb(31, 31, 31, .5);
+    outline: none;
+}
+
+div.mod-cont div.mod-left{
+    display: grid;
+    grid-template-rows: repeat(2, auto) 1fr;
+    border-radius: 0 0 10px 10px;
+    align-items: baseline;
+    align-content: baseline;
+}
+
+div.mod-cont div.mod-right span.right-head{
+    font-size: 2.9dvh;
+    padding: 1.5dvh;
+    text-align: center;
+    color: #5B7D5A;
+    font-weight: 600;
+}
+
+div.mod-cont div.mod-right{
+    display: grid;
+    grid-template-rows: repeat(2, auto) 1fr;
+    border-radius: 0 0 5dvh 5dvh;
+    align-items: baseline;
+    align-content: baseline;
+}
+
+div.mod-cont div.mod-right span#divider{
+    padding: 3.5dvh;
+}
+
+div.mod-cont div.mod-right div.bus-form{
+    position: relative;
+    display: grid;
+    width: min-content;
+    height: min-content;
+    padding: 3.4dvh 4dvh;
+    justify-self: center;
+    white-space: nowrap;
+    gap: 3dvh;
+    font-size: 2.8dvh;
+    background-color: white;
+    border-radius: 1dvh;
+}
+
+div.mod-cont div.mod-right div.bus-form p{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1dvh;
+}
+
+div.mod-cont div.mod-right div.bus-form p span,
+div.mod-cont div.mod-right div.bus-form p label{
+    color: #747474;
+}
+
+div.mod-cont div.mod-right div.bus-form input[type=text]{
+    border-radius: 10dvh;
+    font-size: 2.8dvh;
+    padding: .2dvh 1.5dvh;
+    border: .1vh solid rgb(31, 31, 31, .5);
+    outline: none;
+}
+
+div.mod-cont div.mod-right div.bus-form select{
+    appearance: none;
+    height: 5dvh;
+    padding: .2dvh 1.5dvh !important;
+    border-radius: 10dvh;
+    border: .1vh solid rgb(31, 31, 31, .5);
+    outline: none;
+    font-size: 2.6dvh;
+    background-image: url(/assets/caret.png);
+    background-position: right 1dvh center;
+    background-size: 3%;
+    background-repeat: no-repeat;
+}
+
+div.mod-cont div.btns{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 3dvh;
+}
+
+div.mod-cont div.btns span{
+    display: grid;
+    height: min-content;
+}
+
+div.mod-cont div.btns button{
+    padding: 1dvh 3dvh;
+    border-radius: 1dvh;
+    width: 13dvh;
+    text-align: center;
+    border: none;
+    box-shadow: 0 0 10px rgb(31, 31, 31, .2);
+    font-size: 2.4dvh;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+div.mod-cont div.btns span:last-child{
+    text-align: right;
+    justify-content: right;
+    justify-items: right;
+}
+
+div.mod-cont div.btns span:last-child button{
+    background-color: #6DA06C;
+    color: white;
+}
+
+div.mod-cont div.btns span:first-child button{
+    background-color: #FE646F;
+    color: white;
+}

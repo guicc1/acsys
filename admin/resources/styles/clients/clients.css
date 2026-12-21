@@ -1,0 +1,500 @@
+.client-headers {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    max-width: 100%; 
+    margin-right: 1rem;
+    margin-top: 5px;
+}
+
+/* Right-side container (Search bar + Notification bell) */
+.client-header-rights {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Search Bar */
+.searchbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.searchbar input {
+    padding: 0.5rem 2.5rem 0.5rem 0.8rem; 
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 400px;
+}
+
+/* Search Icon Inside Input */
+.searchbar i {
+    position: absolute;
+    right: 10px;
+    font-size: 1.2rem;
+    color: black;
+    cursor: pointer;
+}
+
+/* Client Container */
+.client-container {
+    width: 99%;
+    height: 75%;
+    margin-top: 10px;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.client-title{
+    font-size: 1.5em;
+    margin-block-end: 0.83em;
+}
+
+/* Table Styling */
+.client-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.client-table th, .client-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.client-table th {
+    background-color: #6DA06C;
+    font-weight: bold;
+    color: white;
+}
+
+.client-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.client-table-container {
+    max-height: 90%;    
+    overflow-y: auto; 
+    overflow-x: auto; 
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* Make the table header sticky */
+.client-table thead {
+    position: sticky;
+    top: 0;
+    background-color: #6DA06C; 
+}
+
+.edit-btn {
+    padding: 6px 12px;
+    background-color: #6DA06C; 
+    color: white;
+    border: none;
+    border-radius: 15px;
+    width: 80px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.edit-btn :hover {
+    background-color: #5c8e5b;
+}
+
+
+/* client Modal overly */
+.clients-container { 
+    width: 80%; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 20px; /* Add rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow */
+}
+
+.clients-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.clients-table th, .clients-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.clients-table th {
+    background-color: #6DA06C;
+    font-weight: bold;
+    color: white;
+}
+
+.clients-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.client-table thead {
+    position: sticky;
+    top: 0;
+    background-color: #6DA06C; 
+}
+
+.clients-table-container {
+    max-height: 90%; 
+    overflow-y: auto; 
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+
+.client-showbtn{
+    padding: 6px 12px;
+    background-color: #6DA06C; 
+    color: white;
+    border: none;
+    border-radius: 15px;
+    width: 80px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.modal { 
+    display: none; 
+    position: fixed; 
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0, 0, 0, 0.5); 
+    justify-content: center; 
+    align-items: center; 
+    z-index: 9;
+}
+.modal-content {
+    background: white; 
+    padding: 20px; 
+    border-radius: 10px; 
+    max-width: 1000px;
+    width: 80%; 
+    height: 90%;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    margin-top: -10px; /* Adjust this value to move the h2 tag higher */
+    color: #6DA06C;
+    font-weight: normal;
+}
+.modal-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.button-container {
+    display: flex;
+    gap: 5px;
+}
+.close { 
+    float: right; 
+    font-size: 20px; 
+    cursor: pointer; 
+}
+
+
+#edit-btn, #update-btn, #cancel-btn, #client-disablebtn{
+    padding: 5px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Edit Button */
+#edit-btn {
+    background-color: #3498db; /* Blue */
+    color: white;
+}
+
+#edit-btn:hover {
+    background-color: #2980b9; /* Darker Blue */
+}
+
+/* Update Button */
+#update-btn {
+    background-color: #27ae60; /* Green */
+    color: white;
+}
+
+#update-btn:hover {
+    background-color: #219150; /* Darker Green */
+ 
+}
+
+/* Cancel Button */
+#cancel-btn {
+    background-color: #e74c3c; /* Red */
+    color: white;
+}
+
+#cancel-btn:hover {
+    background-color: #c0392b; /* Darker Red */
+    
+}
+
+#client-disablebtn {
+    background-color: #e74c3c; /* Blue */
+    color: white;
+}
+
+#client-disablebtn:hover {
+    background-color: #c0392b; /* Darker Red */
+    
+}
+.client-details-row {
+    border-top: 2px solid #6DA06C; 
+    border-bottom: 2px solid #6DA06C; 
+    border-radius: 20px; 
+    padding-top: 15px;
+    margin-bottom: 15px; 
+}
+
+
+.modal-row {
+    display: flex;
+    flex-wrap: nowrap; 
+    gap: 20px;
+    width: 100%;
+    align-items: flex-start; 
+}
+
+
+.client-avatar {
+    flex: 1;
+    min-width: 100px; 
+    max-width: 200px;
+    text-align: center; 
+}
+
+.client-information-cont {
+    flex: 1; 
+}
+
+.profile-info-cont {
+    flex: 1; 
+}
+
+
+.business-info-cont, .addbus-info-cont {
+    flex: 1;
+}
+.client-avatar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+}
+.client-avatar i {
+    font-size: 120px;
+    color: #333;
+}
+
+#client-avatar-img {
+    width: 120px; /* Adjust size as needed */
+    height: 120px;
+    border-radius: 50%; /* Makes the image round */
+    object-fit: cover; /* Ensures the image is properly contained in the round shape */
+    border: 2px solid #ccc; /* Optional border around the avatar */
+}
+
+.addbus-info-cont {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    min-height: 250px; 
+}
+#addbusiness-btn {
+    padding: 10px 20px;
+    background-color: #6DA06C;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#addbusiness-btn:hover {
+    background-color: #4CA745;;
+}
+.business-details-row {
+    border-top: 2px solid #6DA06C; 
+    border-bottom: 2px solid #6DA06C; 
+    border-radius: 20px; 
+    padding: 15px 0px 0px 15px;
+    margin-bottom: 15px; 
+}
+.business-details-row, .addbus-info-cont {
+    flex: 1; 
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+}
+
+/* Ensure proper alignment of labels and inputs */
+.business-info-cont p,
+.profile-info-cont p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px 
+}
+.business-info-cont p strong,
+.profile-info-cont p strong {
+    width: 150px; 
+    text-align: right; 
+}
+.business-info-cont p input,
+.business-info-cont p select,
+.profile-info-cont p input{
+    width: 70%; 
+    max-width: 200px;
+    flex: 1; 
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+#modal-prof-tin {
+    border-radius: 20px; /* Adjust the value as needed */
+    padding: 5px;
+    border: 1px solid #ccc;
+    width: 80%; 
+}
+
+.modal-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.client-information-cont,
+.profile-info-cont,
+    .business-info-cont {
+        width: 50%;
+    }
+
+    .client-information-cont p,
+    .profile-info-cont p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 5px 
+    }
+    .client-information-cont p strong,
+    .profile-info-cont p strong {
+        width: 100px; 
+        text-align: right;
+        
+    }
+
+/* Add Business Modal */
+
+/* Modal Background Overlay */
+.addbusiness-modal-overlay-clients {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Modal Container */
+.addbusiness-cont-modal {
+    width: 670px;
+    height: 300px;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    padding: 25px;
+    position: relative;
+}
+
+/* Left Content */
+.left-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.left-content label {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.left-content input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+/* Right Content */
+.right-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* Add Button at the Top Right */
+.right-content button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    background: #007BFF;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Labels */
+.right-content label {
+    font-weight: bold;
+    margin-top: 50px;
+}
+
+/* Dropdowns */
+.right-content select {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.right-content input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    margin-top: 5px;
+}
+

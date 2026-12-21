@@ -1,0 +1,600 @@
+div.main-cont{
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+div.content-cont{
+    /* padding: .4rem 1rem 2rem .5rem; */
+    display: grid;
+    padding: .4rem 1rem 2rem .5rem;
+    align-content: normal;
+}
+
+table{
+    table-layout: fixed !important;
+    border-collapse: collapse;
+}
+
+div.coa{
+    position: relative;
+    display: grid;
+
+    grid-template-columns: .3fr 1fr;
+    grid-template-rows: auto;
+
+    height: 100%;
+    width: 100%;
+
+    gap: 1rem;
+}
+
+div.coa div.cont{
+    position: relative;
+    width: 100%;
+    padding-top: 0;
+}
+
+div.coa div.cont.left{
+    position: relative;
+    height: 100%;
+    padding-top: 0;
+
+    display: grid;
+    grid-auto-flow: row;
+    gap: 1rem;
+    grid-template-rows: auto 1fr;
+    width: fit-content;
+}
+
+div.coa div.cont.right{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+    padding-top: 0;
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+div.coa div.cont.left p{
+    width: 100%;
+    text-align: center;
+    font-weight: 600;
+}
+
+div.coa div.cont.left div.clients{
+    display: none;
+    overflow-y: auto;
+    height: 100%;
+    border-radius: 5px;
+    box-shadow: inset 0 0 6px rgb(31, 31, 31, .3);
+    background-color: white;
+}
+
+div.coa div.cont.left div.clients div table{
+    position: relative;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: .9rem;
+    user-select: none;
+    table-layout: fixed;
+    text-align: center;
+}
+
+div.coa div.cont.left div.clients div{
+    position: relative;
+    width: fit-content;
+    height: 30dvh;
+}
+
+div.coa div.cont.left div.clients::-webkit-scrollbar {
+    width: .4rem;
+    height: .4rem;
+    background-color: transparent;
+}
+
+div.coa div.cont.left div.clients::-webkit-scrollbar-thumb {
+    border-radius: 30px;
+    background-color: rgba(91, 125, 90, 0.5);
+    border: 5px solid transparent;
+    background-clip: border-box;
+}
+
+div.coa div.cont.left div.clients::-webkit-scrollbar-track {
+    margin: 0.3rem;
+}
+
+div.coa div.cont.left div.clients div table thead{
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+div.coa div.cont.left div.clients div table thead th{
+    background-color: #6da06c;
+    color: white;
+    padding: .4rem 0;
+    font-size: .8rem;
+    font-weight: 600;
+    width: 100vh;
+    white-space: nowrap;
+}
+
+div.coa div.cont.left div.clients div table tbody{
+    border-top: 0;
+    font-size: .8rem;
+    text-align: center;
+    width: 100%;
+}
+
+div.coa div.cont.left div.clients div table tbody td{
+    padding: .5rem 0;
+    width: 100vh;
+    border-bottom: 1px solid rgb(31, 31, 31, .4);
+}
+
+div.coa div.cont.left div.clients div table tbody tr.active{
+    background-color: rgb(108, 160, 108, .6);
+}
+
+div.coa div.cont.left div.clients div table tbody tr:hover{
+    background-color: rgb(108, 160, 108, .3);
+    cursor: pointer;
+}
+
+div.coa div.cont.right > p{
+    width: 100%;
+    text-align: center;
+    margin: .5rem 0;
+    margin-top: 0;
+    grid-column: 2 / 3;
+    font-weight: 600;
+}
+
+div.coa div.cont.right > p:first-child{
+    grid-column: 1 / 2;
+}
+
+div.coa div.cont.right div.gen-table{
+    overflow-y: auto;
+    height: 100%;
+    border-radius: 5px 5px 0 0;
+    box-shadow: inset 0 6px 6px rgb(31, 31, 31, .3);
+    background-color: white;
+    border: 1px solid rgb(31, 31, 31, .2);
+}
+
+div.coa div.cont.right div.gen-table div table{
+    position: relative;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: .9rem;
+    user-select: none;
+    table-layout: fixed;
+    text-align: center;
+}
+
+div.coa div.cont.right div.gen-table div{
+    position: relative;
+    width: fit-content;
+    height: 30dvh;
+}
+
+div.coa div.cont.right div.gen-table::-webkit-scrollbar {
+    width: .4rem;
+    height: .4rem;
+    background-color: transparent;
+}
+
+div.coa div.cont.right div.gen-table::-webkit-scrollbar-thumb {
+    border-radius: 30px;
+    background-color: rgba(91, 125, 90, 0.5);
+    border: 5px solid transparent;
+    background-clip: border-box;
+}
+
+div.coa div.cont.right div.gen-table::-webkit-scrollbar-track {
+    margin: 0.3rem;
+}
+
+div.coa div.cont.right div.gen-table div table thead{
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+div.coa div.cont.right div.gen-table div table thead th{
+    background-color: #6da06c;
+    color: white;
+    padding: .4rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 100vh;
+    white-space: nowrap;
+}
+
+div.coa div.cont.right div.gen-table div table tbody{
+    border-top: 0;
+    font-size: 1rem;
+    text-align: center;
+    width: 100%;
+}
+
+div.coa div.cont.right div.gen-table div table tbody td{
+    padding: .5rem 0;
+    width: 100vh;
+    border-bottom: 1px solid rgb(31, 31, 31, .4);
+}
+
+div.coa div.cont.right div.gen-table div table tbody tr.active{
+    background-color: rgb(108, 160, 108, .6);
+}
+
+div.coa div.cont.right div.gen-table div table tbody tr:hover{
+    background-color: rgb(108, 160, 108, .3);
+    cursor: pointer;
+}
+
+div.cont.right div.gen-input form input[name=dr-bal],
+div.cont.right div.gen-input form input[name=cr-bal]{
+    text-align: right;
+}
+
+div.coa div.cont.left div.gen-input{
+    position: relative;
+    align-content: center;
+    display: grid;
+    gap: 1rem;
+    background-color: white;
+    border-radius: 5px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgb(31, 31, 31, .3);
+    height: fit-content;
+    width: fit-content;
+    justify-self: center;
+    margin: 0 auto;
+}
+
+div.coa div.cont.left div.gen-input > p{
+    text-align: center;
+    margin: .4rem;
+}
+
+div.coa div.cont.left div.gen-input form{
+    display: grid;
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+    gap: .4rem;
+    width: 100%;
+}
+
+div.coa div.cont.left div.gen-input form span{
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: .4fr 1fr;
+    column-gap: .3rem;
+    align-items: center;
+}
+
+div.coa div.cont.left div.gen-input form span p:first-child{
+    font-size: 1rem;
+    text-align: right;
+}
+
+div.coa div.cont.left div.gen-input form span p:last-child{
+    text-align: left;
+}
+
+div.coa div.cont.left div.gen-input form input:not(input[type=submit]),
+div.coa div.cont.left div.gen-input form select{
+    padding: .2rem .6rem;
+    border-radius: 20px;
+    border: 1px solid rgb(31, 31, 31, .4);
+    outline: none;
+    user-select: none;
+    width: 100%;
+    font-size: 1rem;
+}
+
+div.coa div.cont.left div.gen-input form input:not(input[name=gen], input[name=del]){
+    border-radius: 5px;
+}
+
+div.coa div.cont.left div.gen-input form span#btn{
+    grid-template-columns: repeat(3, auto);
+    font-size: .9rem;
+    width: min-content;
+    justify-self: center;
+    margin: 0 auto;
+}
+
+div.coa div.cont.left div.gen-input form span#btn p{
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    width: fit-content;
+}
+
+div.coa div.cont.left div.gen-input form span#btn p input[name=gen]{
+    padding: .4rem 1rem;
+    background-color: #6da06c;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+}
+
+div.coa div.cont.left div.gen-input form span#btn p input[name=del]{
+    padding: .4rem 1rem;
+    background-color: #CC3A40;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+}
+
+div.coa div.cont.left div.gen-input form span#btn p input[name=upd]{
+    display: none;
+    padding: .4rem 1rem;
+    background-color: #3795E4;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+}
+
+div.coa div.cont.left div.gen-input form span#btn p input[type=submit]:hover{
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .8);
+}
+
+div.coa div.cont.right div.gen-tot{
+    background-color: #F5F5F5;
+    position: relative;
+    margin-bottom: 0;
+    border-radius: 0 0 5px 5px;
+    border: 1px solid rgb(31, 31, 31, .2);
+    color: #1f1f1fa1;
+    user-select: none;
+}
+
+div.coa div.cont.right div.gen-tot table.gen-tot td{
+    width: 100vh;
+    text-align: center;
+    padding: .2rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+input[type=submit]:disabled{
+    box-shadow: none !important;
+    opacity: .8;
+    cursor: default !important;
+}
+
+div.coa div.cont.right div.gen-tot table.gen-tot td#gen-dr{
+    color: #6da06c;
+}
+
+div.coa div.cont.right div.gen-tot table.gen-tot td#gen-cr{
+    color: #CC3A40;
+}
+
+div.cont.bot{
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 1rem;
+}
+
+div.cont.bot div.sub-input{
+    position: relative;
+    align-content: center;
+    display: grid;
+    gap: 1rem;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgb(31, 31, 31, .3);
+    grid-column: 1 / 2;
+
+    height: fit-content;
+}
+
+div.cont.bot div.sub-input form {
+    display: grid;
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+    gap: .4rem;
+    width: 100%;
+}
+
+div.cont.bot div.sub-input form span {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: .4fr 1fr;
+    column-gap: .3rem;
+    align-items: center;
+    text-wrap: nowrap;
+}
+
+div.cont.bot div.sub-input form span p:first-child {
+    font-size: .8rem;
+    text-align: right;
+}
+
+div.cont.bot div.sub-input form span p:last-child {
+    text-align: left;
+}
+
+div.cont.bot div.sub-input form input:not(input[type=submit]),
+div.cont.bot div.sub-input form select{
+    padding: .2rem .6rem;
+    border-radius: 20px;
+    border: 1px solid rgb(31, 31, 31, .4);
+    outline: none;
+    user-select: none;
+    width: 100%;
+}
+
+div.cont.bot div.sub-input form input:not(input[name=gen], input[name=del]){
+    border-radius: 5px;
+}
+
+div.cont.bot div.sub-input form span#btn{
+    grid-template-columns: repeat(2, auto);
+    font-size: .9rem;
+}
+
+
+div.cont.bot div.sub-input form span#btn p{
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+div.cont.bot div.sub-input form span#btn p input[name=sub]{
+    padding: .2rem 1rem;
+    background-color: #6da06c;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 20px;
+    float: right;
+}
+
+div.cont.bot div.sub-input form span#btn p input[name=del]{
+    padding: .2rem 1rem;
+    background-color: #CC3A40;
+    color: white;
+    margin-top: 1rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 20px;
+    float: left;
+}
+
+div.cont.bot div.sub-input form span#btn p input[type=submit]:hover{
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .8);
+}
+
+div.cont.bot > p:first-child{
+    grid-column: 1 / 2;
+}
+
+div.cont.bot > p {
+    width: 100%;
+    text-align: center;
+    margin: .5rem 0;
+    margin-top: 0;
+    font-weight: 600;
+}
+
+div.cont.right div.sub-table{
+    overflow-y: auto;
+    height: 100%;
+    border-radius: 5px ;
+    box-shadow: inset 0 0 6px rgb(31, 31, 31, .3);
+    background-color: white;
+}
+
+div.cont.right div.sub-table div table{
+    position: relative;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: .9rem;
+    user-select: none;
+    table-layout: fixed;
+    text-align: center;
+}
+
+div.cont.right div.sub-table div{
+    position: relative;
+    width: fit-content;
+    height: 30dvh;
+}
+
+div.cont.right div.sub-table::-webkit-scrollbar {
+    width: .4rem;
+    height: .4rem;
+    background-color: transparent;
+}
+
+div.cont.right div.sub-table::-webkit-scrollbar-thumb {
+    border-radius: 30px;
+    background-color: rgba(91, 125, 90, 0.5);
+    border: 5px solid transparent;
+    background-clip: border-box;
+}
+
+div.cont.right div.sub-table::-webkit-scrollbar-track {
+    margin: 0.3rem;
+}
+
+div.cont.right div.sub-table div table thead{
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+div.cont.right div.sub-table div table thead th{
+    background-color: #6da06c;
+    color: white;
+    padding: .4rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 100vh;
+    white-space: nowrap;
+}
+
+div.cont.right div.sub-table div table tbody{
+    border-top: 0;
+    font-size: 1rem;
+    text-align: center;
+    width: 100%;
+}
+
+div.cont.right div.sub-table div table tbody td{
+    padding: .5rem;
+    border-bottom: 1px solid rgb(31, 31, 31, .4);
+}
+
+div.cont.right div.sub-table div table tbody tr.active{
+    background-color: rgb(108, 160, 108, .6);
+}
+
+div.cont.right div.sub-table div table tbody tr:hover{
+    background-color: rgb(108, 160, 108, .3);
+    cursor: pointer;
+}
+
+div.cont.bot div.sub-input form input[name=beg-bal]{
+    text-align: right;
+}
+
+div.cont.right div.sub-table div table span.del-sub{
+    display: grid;
+    height: 100%;
+    align-items: center;
+    align-content: center;
+}
+
+div.cont.right div.sub-table div table span.del-sub img{
+    height: 1.3rem;
+    margin: 0 auto;
+}
+
+div.cont.right div.sub-table div table span.del-sub img:hover{
+    opacity: .9;
+    filter: drop-shadow(0 0 5px rgb(31, 31, 31, .3));
+}
+
+div.cont.right div.sub-table div table span.del-sub img:active{
+    opacity: 1;
+}
